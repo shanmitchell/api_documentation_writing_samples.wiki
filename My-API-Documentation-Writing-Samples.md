@@ -39,9 +39,15 @@ End-point for this operation:
 `{{baseUrl}}/v1/balance`
 
 
+### Responses
 Responses will return standard codes.
 
 Response Code 200 OK
+Response Code 400 Bad Request
+
+#### Parameters:
+
+parameter1 - 
 
 
 
