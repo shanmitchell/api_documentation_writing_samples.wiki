@@ -31,6 +31,13 @@ As a developer using the stripe API you can (balances, charges, customers, etc.)
 - Check the balance on a credit card
 - ...
 
+### Balance
+You can use the balance request to find out what the amount available is on the credit card.
+
+`GET` operation is possible only for this request.
+End-point for this operation: 
+`{{baseUrl}}/v1/balance`
+
 
 
 
