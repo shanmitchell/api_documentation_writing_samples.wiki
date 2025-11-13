@@ -39,6 +39,9 @@ End-point for this operation:
 `{{baseUrl}}/v1/balance`
 
 
+Responses will return standard codes.
+
+Response Code 200 OK
 
 
 
